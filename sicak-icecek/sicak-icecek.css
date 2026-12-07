@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #EAF4FF;
+  line-height: 1.5;
+}
+
+.icecek-menu {
+  text-align: center;
+  background-color: #102A56;
+  color: #EAF4FF;
+  padding: 1.5rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.icecek-menu h1 {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+}
+
+.tum-icecek {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.icecek-kart {
+  background-color: #F1F5F9;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(16, 42, 86, 0.10); /* arka plandaki kutuyu zeminden ayırır */
+  margin-bottom: 1.25rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.icecek-kart h2 {
+  color: #102A56;
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.3px;
+  text-align: center;
+}
+
+/* DÜZELTİLEN KISIM: sabit oran, tüm ekranlarda düzgün ve tutarlı görünür */
+.icecek-kart img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}
+
+.fiyat {
+  display: inline-block;
+  background-color: #EAF4FF;
+  color: #102A56;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin: 12px 0 6px 0;
+}
+
+.sepete-ekle {
+  width: 80%;
+  max-width: 220px;
+  padding: 12px 16px;
+  display: block;
+  margin: 12px auto 0 auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+  background-color: #0EA5E9;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.25);
+}
+
+.sepete-ekle:hover {
+  background-color: #102A56;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(16, 42, 86, 0.25);
+}
+
+.sepete-ekle:active {
+  transform: translateY(0);
+}
+
+.ust-menu {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(16, 42, 86, 0.10);
+  width: 100%;
+}
+
+.ust-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto; /* Mobilde sığmazsa yatay kaydırma sağlar */
+  -webkit-overflow-scrolling: touch;
+  padding: 0 0.5rem;
+}
+
+.ust-menu li {
+  white-space: nowrap; /* Menü yazılarının alt satıra kırılmasını önler */
+}
+
+.ust-menu a {
+  display: block;
+  text-decoration: none;
+  color: #102A56;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 16px;
+  transition: 0.25s;
+}
+
+.ust-menu a:hover {
+  background-color: #EAF4FF;
+  color: #0EA5E9;
+}
+
+/* Mobil ekranlarda menü sola hizalı başlasın ki ilk sekme kesilmesin */
+@media (max-width: 650px) {
+  .ust-menu ul {
+    justify-content: flex-start;
+  }
+
+  /* Küçük ekranlarda resim biraz daha uzun olsun, içerik daha çok görünsün */
+  .icecek-kart img {
+    aspect-ratio: 4 / 3;
+  }
+}
+.icecek-kart {
+  display: flex;
+  flex-direction: column;
+}
+
+.icecek-kart .sepete-ekle {
+  margin-top: auto;
+}

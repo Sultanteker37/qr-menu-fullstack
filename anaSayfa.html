@@ -9,10 +9,31 @@
   <body>
     <header>
       <div class="header-top">
-        <h1>SORA</h1>
-        <a href="#sepet">🛒 </a>
+        <a href="anaSayfa.html" class="logo-alan">
+          <img src="img/sora-logo.jpeg" alt="Sora Logo" class="logo-img" />
+          <h1>Sora</h1>
+        </a>
+        <!-- DEĞİŞTİ: "Sepet" yazısı yerine ikon -->
+        <a href="#sepet" class="kart" aria-label="Sepet">
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path
+              d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"
+            />
+          </svg>
+        </a>
       </div>
-      <p>HOŞ GELDİNİZ</p>
+      <p>Taze ve özenli lezzetler</p>
     </header>
     <nav>
       <ul>
@@ -29,39 +50,50 @@
       <section>
         <h2>MENÜ</h2>
         <article>
-          <a href="kahvalti/kahvaltıcesitleri.html"
-            ><h3>Kahvaltı Çeşitleri</h3></a
-          >
-          <img
-            src="img/karadeniz-kahvaltisinda-neler-olur-dogu-karadenizin-essiz-tatlari.jpg"
-            alt="Görsel Yüklenemedi!"
-          />
+          <a href="kahvalti/kahvaltıcesitleri.html">
+            <h3>Kahvaltı Çeşitleri</h3>
+            <img
+              src="img/karadeniz-kahvaltisinda-neler-olur-dogu-karadenizin-essiz-tatlari.jpg"
+              alt="Görsel Yüklenemedi!"
+            />
+          </a>
         </article>
       </section>
       <section>
         <article>
-          <a href="yemek-cesit/yemek-cesit.html"><h3>Yemek Çeşitleri</h3></a>
-          <img src="img/yemek.jpg" alt="Görsel Yüklenemedi!" />
+          <a href="yemek-cesit/yemek-cesit.html">
+            <h3>Yemek Çeşitleri</h3>
+            <img src="img/yemek.jpg" alt="Görsel Yüklenemedi!" />
+          </a>
         </article>
       </section>
       <section>
         <article>
-          <a href="sicak-icecek/sicak-icecek.html"><h3>Sıcak İçecekler</h3></a>
-          <img src="img/sicakIcecek,.jpg" alt="Görsel Yüklenemedi!" />
+          <a href="sicak-icecek/sicak-icecek.html">
+            <h3>Sıcak İçecekler</h3>
+            <img src="img/sicakIcecek,.jpg" alt="Görsel Yüklenemedi!" />
+          </a>
         </article>
       </section>
       <section>
         <article>
-          <a href="soguk-icecek/soguk-icecek.html"><h3>Soğuk İçecekler</h3></a>
-          <img src="img/sogukIcecek.jpg" alt="Görsel Yüklenemedi!" />
+          <a href="soguk-icecek/soguk-icecek.html">
+            <h3>Soğuk İçecekler</h3>
+            <img src="img/sogukIcecek.jpg" alt="Görsel Yüklenemedi!" />
+          </a>
         </article>
       </section>
       <aside id="sepet" class="cart-panel">
         <div class="cart-header">
           <h2>Sepetim</h2>
-          <a href="#" class="kapatma">⌂</a>
+          <!-- DEĞİŞTİ: ikon yerine kapatma butonu -->
+          <a href="anaSayfa.html" class="kapatma-yazi">Menüye dön</a>
         </div>
-        <p>Sepetiniz Boş</p>
+        <p class="sepet-bos">Sepetiniz şu an boş</p>
+        <div class="sep-toplam">
+          <span>Toplam</span>
+          <strong>0 TL</strong>
+        </div>
         <button class="sip-buton">Siparişi Onayla</button>
       </aside>
     </main>
@@ -70,6 +102,7 @@
       <p>Artvin/Merkez</p>
       <p>+90537</p>
     </footer>
+    <!-- DEĞİŞTİ: script artık </body>'den önce -->
+    <script src="anaSayfa.js"></script>
   </body>
-  <script src="anaSayfa.js"></script>
 </html>

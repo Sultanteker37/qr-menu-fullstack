@@ -43,6 +43,7 @@ body {
   font-weight: 800;
   margin-bottom: 0.75rem;
   letter-spacing: -0.3px;
+    text-align: center;
 }
 
 .kahvalti-karti img {
@@ -88,4 +89,48 @@ body {
 
 .sepete-ekle:active {
   transform: translateY(0);
+}
+.ust-menu {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(16, 42, 86, 0.10);
+  width: 100%;
+}
+
+.ust-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto;           /* Mobilde sığmazsa yatay kaydırma sağlar */
+  -webkit-overflow-scrolling: touch;
+  padding: 0 0.5rem;
+}
+
+.ust-menu li {
+  white-space: nowrap;        /* Menü yazılarının alt satıra kırılmasını önler */
+}
+
+.ust-menu a {
+  display: block;
+  text-decoration: none;
+  color: #102A56;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 16px;
+  transition: 0.25s;
+}
+
+.ust-menu a:hover {
+  background-color: #EAF4FF;
+  color: #0EA5E9;
+}
+
+/* Mobil ekranlarda menü sola hizalı başlasın ki ilk sekme kesilmesin */
+@media (max-width: 650px) {
+  .ust-menu ul {
+    justify-content: flex-start;
+  }
 }

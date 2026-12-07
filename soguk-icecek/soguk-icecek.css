@@ -1,0 +1,189 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #EAF4FF;
+  color: #102A56;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Üst Başlık */
+.soguk-menu {
+  text-align: center;
+  background-color: #102A56;
+  color: #EAF4FF;
+  padding: clamp(1rem, 3vw, 1.75rem) 1rem;
+  margin-bottom: 0;
+}
+
+.soguk-menu h1 {
+  font-size: clamp(1.35rem, 4vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+/* Yapışkan (Sticky) Üst Menü */
+.ust-menu {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(16, 42, 86, 0.10);
+  width: 100%;
+  margin-bottom: clamp(1rem, 3vw, 1.75rem);
+}
+
+.ust-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  padding: 0 0.5rem;
+}
+
+.ust-menu li {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.ust-menu a {
+  display: block;
+  text-decoration: none;
+  color: #102A56;
+  font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+  font-weight: 700;
+  padding: clamp(11px, 2vw, 14px) clamp(10px, 2vw, 18px);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.ust-menu a:hover,
+.ust-menu a:focus-visible {
+  background-color: #EAF4FF;
+  color: #0EA5E9;
+}
+
+/* Kart Kapsayıcısı */
+.tum-soguk {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 0 clamp(0.75rem, 3vw, 1.25rem) 2rem;
+}
+
+.soguk-kart {
+  background-color: #F1F5F9;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(16, 42, 86, 0.10);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  overflow: hidden;
+}
+
+.soguk-kart h2 {
+  color: #102A56;
+  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.3px;
+  text-align: center;
+}
+
+/* Standart Kart Görselleri (Ice Tea, Meyve Suyu vb.) */
+.soguk-kart img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+}
+
+/* Ayran ve Limonata: mevcut görünüm ve oranı koruyarak esnek yükseklik */
+.soguk-kart.tam-gorunum img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: clamp(200px, 42vw, 280px);
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 16px;
+}
+
+/* Sadece limonata görseli için ortalı hizalama */
+.soguk-kart.tam-gorunum.soguk-kartlim img {
+  object-position: center;
+}
+
+/* Fiyat Rozeti */
+.fiyat {
+  display: inline-block;
+  background-color: #EAF4FF;
+  color: #102A56;
+  font-size: clamp(0.95rem, 2.2vw, 1.125rem);
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin: 12px 0 6px 0;
+}
+
+/* Sepete Ekle Butonu */
+.sepete-ekle {
+  width: 85%;
+  max-width: 240px;
+  padding: clamp(10px, 2.2vw, 12px) 16px;
+  display: block;
+  margin: 12px auto 0 auto;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  background-color: #0EA5E9;
+  color: #FFFFFF;
+  font-size: clamp(0.9rem, 2vw, 0.95rem);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.25);
+}
+
+.sepete-ekle:hover {
+  background-color: #102A56;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(16, 42, 86, 0.25);
+}
+
+.sepete-ekle:active {
+  transform: translateY(0);
+}
+
+/* Mobil Düzenlemeler */
+@media (max-width: 650px) {
+  .ust-menu ul {
+    justify-content: flex-start;
+  }
+
+  .soguk-kart.tam-gorunum img {
+    height: clamp(190px, 50vw, 260px);
+  }
+}
+
+/* Geniş Ekran İyileştirmesi */
+@media (min-width: 1024px) {
+  .tum-soguk {
+    max-width: 780px;
+  }
+}
